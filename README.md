@@ -1,29 +1,34 @@
-<h1 align="center"> Tech News 📰 </h1>
+# Tech News
 
-![image](https://github.com/paulfms/projeto-news-frontend/assets/15272145/9bea9584-715b-4964-97b1-b8872fbf5cc6)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-news-frontend/)
 
-<p align="center"> Criado no dia 04/06/2024 </p>
+## About
 
-## ☀️ Sobre
-O Projeto Tech News (Portal de Notícias) do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos Avançado de HTML e CSS aprendidos em aulas de forma prática.
+A technology news homepage presents a lead story, secondary headlines, and sections grouped by topic. The articles and thumbnails are part of the static page.
 
-Nesse projeto foi utilizado de forma avançada:
-- HTML
-- CSS
-- Grid
-- Grid Template areas
-- Grid Template columns
-- Flexbox
-- Normal flow
-- Position
-- Variáveis
+## Screenshots across devices
 
-## 🔗 Projeto em produção
+![Tech News · Desktop](./docs/screenshots/desktop.jpg)
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-news-frontend/
+| Tablet | Mobile |
+| --- | --- |
+| ![Tech News · Tablet](./docs/screenshots/tablet.jpg) | ![Tech News · Mobile](./docs/screenshots/mobile.jpg) |
 
-## 🎉 Reconhecimento
+## Technologies and structure
 
-Rocketseat e Sirius,
+| Location | Responsibility |
+| --- | --- |
+| [`index.html`](./index.html) | Semantic sections organize the editorial hierarchy and associate headlines with images. |
+| [`styles/sections.css`](./styles/sections.css) | CSS Grid defines the placement and proportions of story cards. |
 
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor do aprendizado em desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Mayk Brito </b> por esse primeiro módulo com conteúdos ricos em conceitos e didática fantástica.
+[Original project notes and acknowledgments](https://github.com/paulfms/projeto-news-frontend/blob/864c0d372fc204e04f8ef20c2f53a2aeecf07480/README.md)
+
+## How to test locally
+
+From the repository root, serve the files with Python 3 and open <http://localhost:8000>.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Compare the main headline, secondary stories, and topic sections against the three viewport captures above.
