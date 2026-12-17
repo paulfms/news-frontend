@@ -1,6 +1,6 @@
 # Tech News
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-news-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/news-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ A technology news homepage presents a lead story, secondary headlines, and secti
 | [`index.html`](./index.html) | Semantic sections organize the editorial hierarchy and associate headlines with images. |
 | [`styles/sections.css`](./styles/sections.css) | CSS Grid defines the placement and proportions of story cards. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-news-frontend/blob/864c0d372fc204e04f8ef20c2f53a2aeecf07480/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/news-frontend/blob/864c0d372fc204e04f8ef20c2f53a2aeecf07480/README.md)
 
 ## How to test locally
 

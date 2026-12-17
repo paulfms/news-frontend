@@ -1,6 +1,6 @@
 # Tech News
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-news-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/news-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Portal de notícias de tecnologia com manchete principal, destaques secundários
 | [`index.html`](./index.html) | As seções organizam a hierarquia editorial e associam manchetes a imagens. |
 | [`styles/sections.css`](./styles/sections.css) | CSS Grid define a posição e as proporções dos cartões de notícias. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-news-frontend/blob/864c0d372fc204e04f8ef20c2f53a2aeecf07480/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/news-frontend/blob/864c0d372fc204e04f8ef20c2f53a2aeecf07480/README.md)
 
 ## Como testar localmente
 
